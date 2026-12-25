@@ -29,6 +29,7 @@ usercontent.dev
 api.swiftgram.app
 api.imem.app
 mbrx.app
+teletype.in
 
 # ============================================================
 # IPV4 ПОДСЕТИ ДАТА-ЦЕНТРОВ TELEGRAM
